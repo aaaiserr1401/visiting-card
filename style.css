@@ -576,28 +576,18 @@ button {
 }
 
 .project-thumb-1 {
-  background-image: linear-gradient(
-      135deg,
-      rgba(0, 224, 255, 0.65),
-      rgba(123, 92, 255, 0.05)
-    ),
-    radial-gradient(circle at 0 0, #ffffff, transparent 50%);
+  background-image: url("img/skillswap-logo.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-color: #ffffff;
 }
 .project-thumb-2 {
-  background-image: linear-gradient(
-      135deg,
-      rgba(255, 75, 129, 0.7),
-      rgba(0, 0, 0, 0.6)
-    ),
-    radial-gradient(circle at 100% 0, #ffffff, transparent 55%);
-}
-.project-thumb-3 {
-  background-image: linear-gradient(
-      135deg,
-      rgba(0, 224, 255, 0.2),
-      rgba(255, 75, 129, 0.6)
-    ),
-    radial-gradient(circle at 0 100%, #ffffff, transparent 55%);
+  background-image: url("img/smart-furniture-logo.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-color: #ffffff;
 }
 
 .project-body {
