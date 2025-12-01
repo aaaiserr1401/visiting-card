@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AISER DEV — Portfolio</title>
+    <meta
+      name="description"
+      content="AISER DEV — frontend developer / designer. Современный 3D сайт-визитка с неоновыми эффектами."
+    />
+    <link rel="stylesheet" href="style.css" />
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="bg-canvas-container">
+      <canvas id="bg-canvas"></canvas>
+    </div>
+
+    <div class="noise-overlay"></div>
+
+    <header class="site-header">
+        <div class="container header-inner">
+        <div class="logo">
+          <span class="logo-mark"></span>
+          <span class="logo-text">Baidaly <span>Aiser</span></span>
+        </div>
+        <nav class="nav">
+          <a href="#hero">Главная</a>
+          <a href="#about">Обо мне</a>
+          <a href="#skills">Навыки</a>
+          <a href="#projects">Проекты</a>
+          <a href="#contacts">Контакты</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section id="hero" class="section hero-section">
+        <div class="container hero-inner">
+          <div class="hero-text" data-sr="left">
+            <p class="hero-tagline">Frontend / Design / 3D</p>
+            <h1 class="hero-title">
+              Baidaly <span>Aiser</span>
+            </h1>
+            <p class="hero-subtitle">
+              Создаю атмосферные, неоновые интерфейсы с 3D-анимациями и плавным
+              UX. Веб-сайты, которые запоминаются.
+            </p>
+            <div class="hero-actions">
+              <button class="btn primary tilt" data-scroll-to="#projects">
+                Смотреть проекты
+              </button>
+              <button class="btn ghost tilt" data-scroll-to="#contacts">
+                Связаться
+              </button>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-card tilt" data-sr="right">
+              <div class="avatar-glow"></div>
+              <div class="avatar">
+                <span class="avatar-initials">AD</span>
+              </div>
+              <div class="hero-card-info">
+                <p class="hero-role">Frontend Developer</p>
+                <p class="hero-location">Earth / Cyberspace</p>
+              </div>
+            </div>
+
+            <div class="hero-3d-label" data-sr="up">
+              <span class="dot"></span>
+              Реальное время · 3D-сцена
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section id="about" class="section about-section">
+        <div class="container about-inner">
+          <div class="section-header" data-sr="up">
+            <p class="section-kicker">/ about</p>
+            <h2>Обо мне</h2>
+            <p class="section-desc">
+              Коротко обо мне, чем я живу в разработке и какую атмосферу несу в
+              проекты.
+            </p>
+          </div>
+
+          <div class="about-content">
+            <div class="about-text" data-sr="left">
+              <p>
+                Меня зовут Baidaly Aiser, мне 18 лет, я живу и учусь в Алматы и
+                сейчас нахожусь на 2 курсе специальности «Информационные
+                системы».
+              </p>
+              <p>
+                Я развиваюсь в веб-разработке сразу в двух направлениях —
+                backend и frontend. Мне нравится соединять архитектуру и дизайн:
+                продумывать логику, скорость и стабильность проекта, а затем
+                оборачивать всё это в чистый, аккуратный и понятный интерфейс.
+              </p>
+            </div>
+
+            <div class="about-facts">
+              <article class="fact-card tilt" data-sr="right">
+                <p class="fact-label">Crew</p>
+                <p class="fact-main">HUNTERS brigade</p>
+              </article>
+
+              <article class="fact-card tilt" data-sr="right" data-sr-delay="80">
+                <p class="fact-label">Status</p>
+                <p class="fact-main">IS student</p>
+              </article>
+
+              <article class="fact-card tilt" data-sr="right" data-sr-delay="140">
+                <p class="fact-label">Focus</p>
+                <p class="fact-main">Frontend · 3D · UI</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section id="skills" class="section skills-section">
+        <div class="container">
+          <div class="section-header" data-sr="up">
+            <p class="section-kicker">/ skills</p>
+            <h2>Навыки</h2>
+            <p class="section-desc">
+              Технологии, с которыми я работаю, и стек, на котором строю свои
+              интерфейсы.
+            </p>
+          </div>
+
+          <div class="skills-grid">
+            <div class="skill-card tilt" data-sr="up">
+              <span class="skill-icon">HTML</span>
+              <p class="skill-name">HTML5</p>
+            </div>
+            <div class="skill-card tilt" data-sr="up" data-sr-delay="60">
+              <span class="skill-icon">CSS</span>
+              <p class="skill-name">CSS3 / Animations</p>
+            </div>
+            <div class="skill-card tilt" data-sr="up" data-sr-delay="120">
+              <span class="skill-icon">JS</span>
+              <p class="skill-name">JavaScript (ES6+)</p>
+            </div>
+            <div class="skill-card tilt" data-sr="up" data-sr-delay="180">
+              <span class="skill-icon">GIT</span>
+              <p class="skill-name">Git / GitHub</p>
+            </div>
+            <div class="skill-card tilt" data-sr="up" data-sr-delay="240">
+              <span class="skill-icon">PY</span>
+              <p class="skill-name">Python (скрипты)</p>
+            </div>
+            <div class="skill-card tilt" data-sr="up" data-sr-delay="300">
+              <span class="skill-icon">3D</span>
+              <p class="skill-name">Three.js / WebGL</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section id="projects" class="section projects-section">
+        <div class="container">
+          <div class="section-header" data-sr="up">
+            <p class="section-kicker">/ projects</p>
+            <h2>Проекты</h2>
+            <p class="section-desc">
+              Подборка работ, где я экспериментировал с анимациями, 3D и
+              визуальным стилем.
+            </p>
+          </div>
+
+          <div class="projects-grid">
+            <article
+              class="project-card tilt"
+              data-sr="up"
+              data-project="project-1"
+            >
+              <div class="project-thumb project-thumb-1"></div>
+              <div class="project-body">
+                <h3 class="project-title">SkillSwap</h3>
+                <p class="project-text">
+                  Платформа для обмена навыками: пользователи создают профили с
+                  навыками и интересами, находят друг друга через продвинутый
+                  поиск и общаются в чате.
+                </p>
+                <button class="btn small primary project-open">
+                  Подробнее
+                </button>
+              </div>
+            </article>
+
+            <article
+              class="project-card tilt"
+              data-sr="up"
+              data-sr-delay="80"
+              data-project="project-2"
+            >
+              <div class="project-thumb project-thumb-2"></div>
+              <div class="project-body">
+                <h3 class="project-title">SMART Мебель</h3>
+                <p class="project-text">
+                  Лендинг компании по производству мебели на заказ с каталогом,
+                  портфолио, формой заявок и интеграцией с WhatsApp и Instagram.
+                </p>
+                <button class="btn small primary project-open">
+                  Подробнее
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contacts -->
+      <section id="contacts" class="section contacts-section">
+        <div class="container">
+          <div class="section-header" data-sr="up">
+            <p class="section-kicker">/ contacts</p>
+            <h2>Контакты</h2>
+            <p class="section-desc">
+              Открыт к коллаборациям, пет-проектам и интересным задачам.
+              Выбирай удобный способ связи.
+            </p>
+          </div>
+
+          <div class="contacts-grid">
+            <a
+              class="contact-card tilt"
+              href="https://instagram.com/aaaiserr"
+              target="_blank"
+              rel="noreferrer"
+              data-sr="up"
+            >
+              <span class="contact-label">Instagram</span>
+              <span class="contact-value">@aaaiserr</span>
+            </a>
+
+            <a
+              class="contact-card tilt"
+              href="https://t.me/aaaiserr"
+              target="_blank"
+              rel="noreferrer"
+              data-sr="up"
+              data-sr-delay="60"
+            >
+              <span class="contact-label">Telegram</span>
+              <span class="contact-value">@aaaiserr</span>
+            </a>
+
+            <a
+              class="contact-card tilt"
+              href="https://github.com/aaaiserr1401"
+              target="_blank"
+              rel="noreferrer"
+              data-sr="up"
+              data-sr-delay="120"
+            >
+              <span class="contact-label">GitHub</span>
+              <span class="contact-value">github.com/aaaiserr1401</span>
+            </a>
+
+            <a
+              class="contact-card tilt"
+              href="mailto:aiserbaidaly07@gmail.com"
+              data-sr="up"
+              data-sr-delay="180"
+            >
+              <span class="contact-label">Gmail</span>
+              <span class="contact-value">aiserbaidaly07@gmail.com</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>© <span id="year"></span> Baidaly Aiser</span>
+        <span class="footer-note">Built with HTML · CSS · JS · Three.js</span>
+      </div>
+    </footer>
+
+    <!-- Project Modal -->
+    <div class="modal-backdrop" data-modal-backdrop>
+      <div class="modal">
+        <button class="modal-close" data-modal-close>×</button>
+        <div class="modal-content" data-modal-content>
+          <!-- Заполняется через JS -->
+        </div>
+      </div>
+    </div>
+
+    <!-- External libs -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r152/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/scrollreveal"></script>
+
+    <script src="main.js"></script>
+  </body>
+  </html>
+
+
