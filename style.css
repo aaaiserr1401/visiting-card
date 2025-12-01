@@ -558,33 +558,23 @@ button {
 
 .project-thumb {
   height: 170px;
-  background-size: cover;
+  background-size: contain;
   background-position: center;
   position: relative;
 }
 
 .project-thumb::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(
-    180deg,
-    rgba(15, 23, 42, 0.05),
-    rgba(255, 255, 255, 0.98)
-  );
-  mix-blend-mode: soft-light;
+  content: none;
 }
 
 .project-thumb-1 {
-  background-image: url("img/skillswap-logo.png");
-  background-size: contain;
+  background-image: url("img/skillswap-logo.jpg");
   background-repeat: no-repeat;
   background-position: center;
   background-color: #ffffff;
 }
 .project-thumb-2 {
-  background-image: url("img/smart-furniture-logo.png");
-  background-size: contain;
+  background-image: url("img/smart-furniture.jpg");
   background-repeat: no-repeat;
   background-position: center;
   background-color: #ffffff;
